@@ -326,22 +326,22 @@
 -------------------------------------------------# here are the info of the dimension
 :accessability
     a dqv:Dimension ;
-    skos:prefLabel "accessability"@en ;
-    skos:definition "Accessibility refers to the dataset being accompanied by clear and transparent access and usage conditions."@en ; 
+    skos:prefLabel "Data accessibility"@en ;
+    skos:definition "Data accessibility refers to the dataset being accompanied by clear and transparent access and usage conditions."@en ; 
     dqv:inCategory :accessAndProvision
     .
 
 :populationCoverage
     a dqv:Dimension ;
-    skos:prefLabel "Population coverage"@en ;
-    skos:definition "Population coverage refers to the degree to which a dataset includes the potential eligible population."@en ; 
+    skos:prefLabel "Coverage of target population"@en ;
+    skos:definition "Coverage of target population refers to the degree to which a dataset includes the potential eligible population."@en ; 
     dqv:inCategory :coverage
     .
 
 :populationRepresentativity
     a dqv:Dimension ;
-    skos:prefLabel "Population representativity"@en ;
-    skos:definition "Population representativity refers to the degree to which the data adequately represent the population in question."@en ; 
+    skos:prefLabel "Population representativeness"@en ;
+    skos:definition "Population representativeness refers to the degree to which the data adequately represent the population in question."@en ; 
     dqv:inCategory :coverage
     .
 
@@ -354,15 +354,15 @@
 
 :dataProvenance
     a dqv:Dimension ;
-    skos:prefLabel "Data provenance"@en ;
-    skos:definition "Data provenance means a description of the source of the data, including context, purpose, method and technology of data generation, documenting agents involved in the provenance of data, data validation routines, source data verification, traceability of changes, and quality control of data."@en ; 
+    skos:prefLabel "Data source"@en ;
+    skos:definition "Data source means a description of the source of the data, including context, purpose, method and technology of data generation, documenting agents involved in the provenance of data, data validation routines, source data verification, traceability of changes, and quality control of data."@en ; 
     dqv:inCategory :dataDocumentation
     .
 
 :metadataScope
     a dqv:Dimension ;
-    skos:prefLabel "Metadata scope"@en ;
-    skos:definition "Metadata scope refers to the availability, comprehensiveness, level of detail of metadata and data dictionary that help users understand the data being used."@en ; 
+    skos:prefLabel "Metadata"@en ;
+    skos:definition "Metadata refers to the availability, comprehensiveness, level of detail of metadata and data dictionary that help users understand the data being used."@en ; 
     dqv:inCategory :dataDocumentation
     .
 
@@ -412,20 +412,20 @@
 -------------------------------------------------#here are the info of the EHDS categories 
 :accessAndProvision
     a  dqv:Category ;
-    skos:prefLabel "Access and Provision"@en ;
-    skos:definition "EHDS category grouping Accessibility dimension"@en 
+    skos:prefLabel "Information on access and provision"@en ;
+    skos:definition "EHDS category grouping Data accessibility dimension"@en 
     . 
 
 :coverage
     a  dqv:Category ;
     skos:prefLabel "Coverage"@en ;
-    skos:definition "EHDS category grouping Population coverage and Population Representativity dimensions"@en 
+    skos:definition "EHDS category grouping Coverage of target population and Population representativeness dimensions"@en 
     . 
 
 :dataDocumentation
     a  dqv:Category ;
     skos:prefLabel "Data documentation"@en ;
-    skos:definition "EHDS category grouping Compliance, Data Provenance and Metadata Scope dimensions"@en 
+    skos:definition "EHDS category grouping Compliance, Data source and Metadata dimensions"@en 
     . 
 
 :technicalQuality
