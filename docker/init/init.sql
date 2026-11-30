@@ -4,17 +4,17 @@
 SET FOREIGN_KEY_CHECKS=0;
 
 INSERT INTO webapp_ehdscategory (name) VALUES
-	 ('Access and provision'),
+	 ('Information on access and provision'),
 	 ('Coverage'),
 	 ('Data documentation'),
 	 ('Technical quality');
 INSERT INTO webapp_dqdimension (name,definition,ehds_category_id,relevance) VALUES
-	 ('Accessibility','Accessibility refers to the dataset being accompanied by clear and transparent access and usage conditions.',1,9.95),
-	 ('Population coverage','Population coverage refers to the degree to which a dataset includes the potential eligible population.',2,6.47),
-	 ('Population representativity','Population representativity refers to the degree to which the data adequately represent the population in question.',2,7.96),
+	 ('Data accessibility','Data accessibility refers to the dataset being accompanied by clear and transparent access and usage conditions.',1,9.95),
+	 ('Coverage of target population','Coverage of target population refers to the degree to which a dataset includes the potential eligible population.',2,6.47),
+	 ('Population representativeness','Population representativeness refers to the degree to which the data adequately represent the population in question.',2,7.96),
 	 ('Compliance','Compliance refers to the degree to which data has attributes that adhere to ethical standards, conventions, protocols or regulations.',3,7.46),
-	 ('Data provenance','Data provenance means a description of the source of the data, including context, purpose, method and technology of data generation, documenting agents involved in the provenance of data, data validation routines, source data verification, traceability of changes, and quality control of data.',3,7.96),
-	 ('Metadata scope','Metadata scope refers to the availability, comprehensiveness, level of detail of metadata and data dictionary that help users understand the data being used.',3,8.46),
+	 ('Data source','Data source means a description of the source of the data, including context, purpose, method and technology of data generation, documenting agents involved in the provenance of data, data validation routines, source data verification, traceability of changes, and quality control of data.',3,7.96),
+	 ('Metadata','Metadata refers to the availability, comprehensiveness, level of detail of metadata and data dictionary that help users understand the data being used.',3,8.46),
 	 ('Accuracy','Accuracy refers to the degree to which observations correctly describe what it was designed to measure.',4,9.95),
 	 ('Coherence','Coherence is defined as the dimension that expresses how different parts of the dataset are uniform in their representation and meaning over time, such as formats, semantics (stability of the data models), and methods.',4,8.96),
 	 ('Completeness','Completeness refers to the degree to which all information that could be available is present in a particular dataset organized as tabular data.',4,8.96),
@@ -29,7 +29,7 @@ INSERT INTO webapp_dqmetric (name,definition,additional_information,measurement_
 HealthDCAT-AP POPULATION COVERAGE: This property provides a definition of the population within the dataset."','According to data holder information: (Number of individuals in the dataset / Total eligible population) x 100%','"(Number of individuals in the dataset / Total eligible population*) x 100%
 
 (* according to data holder''s information)"',100.0,2,0),
-	 ('Population representativity','How closely does the observed population represent the expected population?','Observed to expected methods suggested in the nominal group are fit for purpose.','According to data holder''s information.','n/a',100.0,3,0),
+	 ('Population representativeness','How closely does the observed population represent the expected population?','Observed to expected methods suggested in the nominal group are fit for purpose.','According to data holder''s information.','n/a',100.0,3,0),
 	 ('Documentation of compliance','Is there documentation of compliance with ethical standards, conventions, protocols or regulations?','','According to data holder''s information.','n/a',100.0,4,0),
 	 ('Dataset source documentation','Is the source of the dataset documented?','','Ideally using a standard vocabulary as in DCAT-AP "dct:source; dct:creator; dct:contributor"','"dct:source
 dct:creator
